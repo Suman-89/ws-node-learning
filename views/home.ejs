@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+</head>
+<body>
+    <h2>
+        Home Page
+    </h2>
+    
+     <a href="/contact">Contact</a>
+    <a href="/about">About</a>
+
+    <h2>My Name is:</h2><br>
+    <% const name = "Suman, "; %>
+    <% for(let i = 0; i<6; i++){ %>
+        <% const id = `ID is ${i+1}`; %>
+        <%= name %>&nbsp;<%= id %> <br>
+    <% } %>
+</body>
+</html>
